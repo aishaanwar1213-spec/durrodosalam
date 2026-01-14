@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+ *{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+
+} *
+
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(237, 234, 230);
+    height: 15vh;
+    width: 100%;
+}
+.left-nav{
+    display: flex;
+}
+.logo{
+    width:50px;
+    height:50px;
+}
+
+.left-nav h1{
+  font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* .dm-serif-text-regular-italic {
+  font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: italic;
+} */
+ .right-nav{
+    margin: 20px;
+    padding: 12px 12px;
+
+ }
+.right-nav button{
+    border: none;
+    font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: normal;
+  padding:12px;
+  background-color:transparent;
+  font-size:20px;
+  color:rgb(112, 9, 9);
+ }
+main{
+  height:85vh;
+  border:red solid 2px;
+ 
+}
+.main-container{
+  margin-top: 40px;
+  background-color: bisque;
+}
+.main-container h1{
+  color:rgb(101, 5, 5);
+   font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.main-container h2{
+  color:rgb(101, 5, 5);
+   font-family: "DM Serif Text", serif;
+  /* font-weight: 400; */
+  font-style: normal;
+}
+.main-container h3{
+  color:rgb(101, 5, 5);
+   font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
